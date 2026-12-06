@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1B3D"/>
+      <stop offset=".55" stop-color="#123A52"/>
+      <stop offset="1" stop-color="#0B6E70"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".35" r=".45">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".09"/>
+    </pattern>
+    <g id="card">
+      <rect width="168" height="64" rx="12" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".28"/>
+      <circle cx="32" cy="32" r="16" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".45"/>
+      <circle cx="32" cy="27" r="5.5" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.6"/>
+      <path d="M22 41c2-6 6-8 10-8s8 2 10 8" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.6"/>
+      <rect x="58" y="20" width="78" height="7" rx="3.5" fill="#FFFFFF" fill-opacity=".5"/>
+      <rect x="58" y="36" width="54" height="6" rx="3" fill="#FFFFFF" fill-opacity=".25"/>
+    </g>
+  </defs>
+  <rect width="1440" height="360" fill="url(#g)"/>
+  <rect width="1440" height="360" fill="url(#dots)"/>
+  <rect width="1440" height="360" fill="url(#glow)"/>
+
+  <!-- world-spanning hiring arcs -->
+  <g fill="none" stroke="#5EEAD4" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="3 7">
+    <path d="M430 250 C 620 70, 860 60, 1010 150"/>
+    <path d="M1010 150 C 1080 110, 1150 110, 1210 140"/>
+    <path d="M1010 150 C 1050 210, 1110 240, 1180 250"/>
+    <path d="M1210 140 C 1270 160, 1320 210, 1350 260"/>
+  </g>
+  <!-- location pins: New York, Berlin, Sweden, Italy, India -->
+  <g fill="#5EEAD4">
+    <circle cx="430" cy="250" r="5"/><circle cx="430" cy="250" r="12" fill-opacity=".18"/>
+    <circle cx="1010" cy="150" r="6"/><circle cx="1010" cy="150" r="15" fill-opacity=".2"/>
+    <circle cx="1210" cy="140" r="5"/><circle cx="1210" cy="140" r="12" fill-opacity=".18"/>
+    <circle cx="1180" cy="250" r="5"/><circle cx="1180" cy="250" r="12" fill-opacity=".18"/>
+    <circle cx="1350" cy="260" r="5"/><circle cx="1350" cy="260" r="12" fill-opacity=".18"/>
+  </g>
+
+  <!-- candidate cards -->
+  <use href="#card" x="560" y="40"/>
+  <use href="#card" x="760" y="214"/>
+  <use href="#card" x="1090" y="34" opacity=".8"/>
+  <use href="#card" x="1230" y="178" opacity=".7"/>
+
+  <!-- shortlisted card with check -->
+  <g transform="translate(830 92)">
+    <rect width="200" height="76" rx="14" fill="#FFFFFF" fill-opacity=".16" stroke="#5EEAD4" stroke-opacity=".9" stroke-width="1.6"/>
+    <circle cx="38" cy="38" r="20" fill="#5EEAD4" fill-opacity=".22" stroke="#5EEAD4"/>
+    <circle cx="38" cy="32" r="7" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <path d="M26 50c2-7 7-10 12-10s10 3 12 10" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <rect x="70" y="24" width="90" height="8" rx="4" fill="#FFFFFF" fill-opacity=".8"/>
+    <rect x="70" y="42" width="62" height="7" rx="3.5" fill="#FFFFFF" fill-opacity=".4"/>
+    <circle cx="186" cy="10" r="14" fill="#F2A541"/>
+    <path d="M179 10l5 5 9-9" fill="none" stroke="#0F1B3D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- magnifier (sourcing) -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="3" stroke-linecap="round">
+    <circle cx="690" cy="160" r="38" fill="#FFFFFF" fill-opacity=".05"/>
+    <path d="M717 187l30 30"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.8">
+    <circle cx="690" cy="152" r="9"/>
+    <path d="M675 176c3-9 9-12 15-12s12 3 15 12"/>
+  </g>
+</svg>
